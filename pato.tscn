@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dmb0j46wlsffj"]
+
+[ext_resource type="Texture2D" uid="uid://xlnqvdgq0uoc" path="res://arte/animacao_pato/pato_5.png" id="1_5m0un"]
+[ext_resource type="Texture2D" uid="uid://bsvhk50law2my" path="res://arte/animacao_pato/pato_1.png" id="2_dov5f"]
+[ext_resource type="Texture2D" uid="uid://dqp1u20cnt8py" path="res://arte/animacao_pato/pato_3.png" id="3_5ml35"]
+[ext_resource type="Texture2D" uid="uid://bw8tc4xkwqv03" path="res://arte/animacao_pato/pato_2.png" id="4_qabus"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8gtb2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5m0un")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dov5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dov5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5ml35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5ml35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qabus")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ixq5g"]
+size = Vector2(202, 315)
+
+[node name="pato" type="Area2D" unique_id=213146385]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=857695493]
+sprite_frames = SubResource("SpriteFrames_8gtb2")
+animation = &"walk"
+frame_progress = 0.61278105
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1484126240]
+position = Vector2(-21, -1.5)
+shape = SubResource("RectangleShape2D_ixq5g")

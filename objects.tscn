@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://jkby165vk244"]
+
+[ext_resource type="Texture2D" uid="uid://c2y2tdkga4skm" path="res://arte/animacao_itens/brocolis_1.png" id="1_f17pa"]
+[ext_resource type="Texture2D" uid="uid://btmf5dodcnbxs" path="res://arte/animacao_itens/miojo_1.png" id="2_g7bp4"]
+[ext_resource type="Texture2D" uid="uid://cilvgx53pnmnr" path="res://arte/animacao_itens/moeda_1.png" id="3_ajhqo"]
+[ext_resource type="Texture2D" uid="uid://c021ve8usnxx" path="res://arte/animacao_itens/sucrilhoscommiojo_1.png" id="4_g2hgt"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_utu0u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_f17pa")
+}],
+"loop": 1,
+"name": &"brocolis",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g7bp4")
+}],
+"loop": 1,
+"name": &"miojo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ajhqo")
+}],
+"loop": 1,
+"name": &"moeda",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_g2hgt")
+}],
+"loop": 1,
+"name": &"sucrilhoscommiojo",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tkest"]
+size = Vector2(100, 111)
+
+[node name="caindo" type="Area2D" unique_id=1453428233]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1072808802]
+position = Vector2(-1, -3)
+scale = Vector2(0.4722222, 0.4722222)
+sprite_frames = SubResource("SpriteFrames_utu0u")
+animation = &"brocolis"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1512926313]
+position = Vector2(-7, -19.5)
+shape = SubResource("RectangleShape2D_tkest")
